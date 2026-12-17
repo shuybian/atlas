@@ -1,32 +1,26 @@
-rule all:
-    input:
-        "data/hw_twoprod/f4",
-        "data/hw_twoprod/passed.txt",
-        "data/hw_twoprod/rejected.txt",
+include: "../_atlas.smk"
 
 
-# 样例 1：两个输入（a, b）-> 一个输出（result）
 rule add_f1_f2:
     input:
-        a="data/hw_twoprod/f1",
-        b="data/hw_twoprod/f2",
+        a=IN["a"],
+        b=IN["b"],
     output:
-        result="data/hw_twoprod/f4",
+        result=protected(f"{OUT}/f4"),
     params:
         op="add",
     script:
-        "../../software/hw_sw/runners/dispatch.py"
+        "../../software/infra/runners/dispatch.py"
 
 
-# 样例 2：一个输入（values）+ 参数（threshold）-> 两个输出（passed, rejected）
 rule filter_f4:
     input:
-        values="data/hw_twoprod/f4",
+        values=f"{OUT}/f4",
     output:
-        passed="data/hw_twoprod/passed.txt",
-        rejected="data/hw_twoprod/rejected.txt",
+        passed=protected(f"{OUT}/passed.txt"),
+        rejected=protected(f"{OUT}/rejected.txt"),
     params:
         op="split_threshold",
-        threshold=200000000,
+        threshold=PARAMS.get("threshold", 0),
     script:
-        "../../software/hw_sw/runners/dispatch.py"
+        "../../software/infra/runners/dispatch.py"

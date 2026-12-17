@@ -1,0 +1,8 @@
+task: hw_twoprod
+
+inputs:
+  a: data/hw_twoprod/f1
+  b: data/hw_twoprod/f2
+
+params:
+  threshold: 200000000
