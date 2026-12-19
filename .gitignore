@@ -2,3 +2,4 @@
 /.atlas-aiida
 .DS_Store
 .DS_Store
+*.h5ad
