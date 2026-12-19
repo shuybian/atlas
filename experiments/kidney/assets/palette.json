@@ -1,0 +1,118 @@
+{
+  "level2": {
+    "PT": "#d60000",
+    "iPT": "#018700",
+    "DTL_ATL": "#b500ff",
+    "TAL": "#05acc6",
+    "iTAL": "#97ff00",
+    "DCT": "#ffa52f",
+    "CNT": "#ff8ec8",
+    "PC": "#79525e",
+    "iDCT_CNT_PC": "#00fdcf",
+    "IC-A": "#afa5ff",
+    "IC-B": "#93ac83",
+    "Podocyte": "#9a6900",
+    "PEC": "#366962",
+    "EC-GC": "#d3008c",
+    "EC-PTC": "#fdf490",
+    "EC-AEA/DVR": "#c86e66",
+    "EC-LYM": "#9ee2ff",
+    "Mesangial": "#00c846",
+    "VSMC": "#a877ac",
+    "Pericyte": "#b8ba01",
+    "Fibro-1": "#f4bfb1",
+    "Fibro-2": "#8c9ab1",
+    "Macrophage": "#ff28fd",
+    "cDC1": "#f2cdff",
+    "cDC2": "#009e7c",
+    "pDC": "#ff6200",
+    "Mast cell": "#56642a",
+    "Neutrophil": "#953f1f",
+    "T/NK cell": "#90318e",
+    "B cell": "#ff3464",
+    "Plasma cell": "#a0e491"
+  },
+  "level2b": {
+    "PT": "#d60000",
+    "iPT": "#018700",
+    "DTL_ATL": "#b500ff",
+    "TAL": "#05acc6",
+    "iTAL": "#97ff00",
+    "DCT": "#ffa52f",
+    "CNT": "#ff8ec8",
+    "PC": "#79525e",
+    "iDCT_CNT_PC": "#00fdcf",
+    "IC-A": "#afa5ff",
+    "IC-B": "#93ac83",
+    "Podocyte": "#9a6900",
+    "PEC": "#366962",
+    "EC-GC": "#d3008c",
+    "EC-PTC": "#fdf490",
+    "EC-AEA/DVR": "#c86e66",
+    "EC-LYM": "#9ee2ff",
+    "Mesangial": "#00c846",
+    "VSMC": "#a877ac",
+    "Pericyte": "#b8ba01",
+    "Fibroblast": "#f4bfb1",
+    "Macrophage": "#ff28fd",
+    "cDC1": "#f2cdff",
+    "cDC2": "#009e7c",
+    "pDC": "#ff6200",
+    "Mast cell": "#56642a",
+    "Neutrophil": "#953f1f",
+    "T/NK cell": "#90318e",
+    "B cell": "#ff3464",
+    "Plasma cell": "#a0e491"
+  },
+  "compartment_cmaps": {
+    "PT": [
+      "YlOrRd",
+      0.15,
+      0.45
+    ],
+    "Loop": [
+      "Reds",
+      0.4,
+      0.9
+    ],
+    "Distal": [
+      "Greens",
+      0.35,
+      0.92
+    ],
+    "Glom": [
+      "Purples",
+      0.45,
+      0.88
+    ],
+    "Endo": [
+      "Blues",
+      0.4,
+      0.92
+    ],
+    "Stroma": [
+      "copper",
+      0.3,
+      0.88
+    ],
+    "Immune": [
+      "RdPu",
+      0.3,
+      0.95
+    ],
+    "Neural": [
+      null,
+      null,
+      null
+    ],
+    "Exclude": [
+      null,
+      null,
+      null
+    ]
+  },
+  "fixed": {
+    "Neural": "#1fa3a3",
+    "Exclude": "#d9d9d9"
+  }
+}

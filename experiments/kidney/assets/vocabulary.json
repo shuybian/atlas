@@ -1,0 +1,451 @@
+{
+  "level1_merge": {
+    "iTAL": "TAL",
+    "iPT": "PT",
+    "DCT_CNT_PC": "DCT_CNT_CD"
+  },
+  "order": [
+    "PT",
+    "iPT",
+    "DTL_ATL",
+    "TAL",
+    "iTAL",
+    "DCT",
+    "CNT",
+    "PC",
+    "iDCT_CNT_PC",
+    "IC-A",
+    "IC-B",
+    "Podocyte",
+    "PEC",
+    "Mesangial",
+    "EC_Glom",
+    "EC-PTC",
+    "EC-arterial",
+    "Lymphatic EC",
+    "VSMC",
+    "Pericyte",
+    "Fibroblast",
+    "Myofibroblast",
+    "Macrophage",
+    "cDC1",
+    "cDC2",
+    "pDC",
+    "Mast cell",
+    "Neutrophil",
+    "CD4 T cell",
+    "CD8 T cell",
+    "B cell",
+    "Plasma cell",
+    "Schwann",
+    "Adipocyte",
+    "Doublet"
+  ],
+  "order_clean": [
+    "PT",
+    "iPT",
+    "DTL_ATL",
+    "TAL",
+    "iTAL",
+    "DCT",
+    "CNT",
+    "PC",
+    "iDCT_CNT_PC",
+    "IC-A",
+    "IC-B",
+    "Podocyte",
+    "PEC",
+    "EC-GC",
+    "EC-PTC",
+    "EC-AEA/DVR",
+    "EC-LYM",
+    "Mesangial",
+    "VSMC",
+    "Pericyte",
+    "Fibro-1",
+    "Fibro-2",
+    "Macrophage",
+    "cDC1",
+    "cDC2",
+    "pDC",
+    "Mast cell",
+    "Neutrophil",
+    "T/NK cell",
+    "B cell",
+    "Plasma cell"
+  ],
+  "order_clean_b": [
+    "PT",
+    "iPT",
+    "DTL_ATL",
+    "TAL",
+    "iTAL",
+    "DCT",
+    "CNT",
+    "PC",
+    "iDCT_CNT_PC",
+    "IC-A",
+    "IC-B",
+    "Podocyte",
+    "PEC",
+    "EC-GC",
+    "EC-PTC",
+    "EC-AEA/DVR",
+    "EC-LYM",
+    "Mesangial",
+    "VSMC",
+    "Pericyte",
+    "Fibroblast",
+    "Macrophage",
+    "cDC1",
+    "cDC2",
+    "pDC",
+    "Mast cell",
+    "Neutrophil",
+    "T/NK cell",
+    "B cell",
+    "Plasma cell"
+  ],
+  "order_full": [
+    "PT",
+    "iPT",
+    "DTL_ATL",
+    "TAL",
+    "iTAL",
+    "DCT",
+    "CNT",
+    "PC",
+    "iDCT_CNT_PC",
+    "IC-A",
+    "IC-B",
+    "Podocyte",
+    "PEC",
+    "EC-GC",
+    "EC-PTC",
+    "EC-AEA/DVR",
+    "EC-LYM",
+    "Mesangial",
+    "VSMC",
+    "Pericyte",
+    "Fibro-1",
+    "Fibro-2",
+    "Macrophage",
+    "cDC1",
+    "cDC2",
+    "pDC",
+    "Mast cell",
+    "Neutrophil",
+    "T/NK cell",
+    "B cell",
+    "Plasma cell",
+    "Schwann",
+    "Adipocyte",
+    "Doublet"
+  ],
+  "ref1_order": [
+    "PT",
+    "DTL_ATL",
+    "TAL",
+    "DCT_CNT_CD",
+    "IC",
+    "Podo",
+    "PEC",
+    "EC",
+    "Stroma",
+    "Immune"
+  ],
+  "rename_legacy": {
+    "EC_Glom": "EC-GC",
+    "EC-arterial": "EC-AEA/DVR",
+    "Lymphatic EC": "EC-LYM",
+    "CD4 T cell": "T/NK cell",
+    "CD8 T cell": "T/NK cell"
+  },
+  "l2_rename": {
+    "EC-Glom": "EC-GC",
+    "EC-VR": "EC-AEA/DVR",
+    "Lymphatic EC": "EC-LYM"
+  },
+  "level2b_map": {
+    "PT": "PT",
+    "iPT": "iPT",
+    "DTL_ATL": "DTL_ATL",
+    "TAL": "TAL",
+    "iTAL": "iTAL",
+    "DCT": "DCT",
+    "CNT": "CNT",
+    "PC": "PC",
+    "iDCT_CNT_PC": "iDCT_CNT_PC",
+    "IC-A": "IC-A",
+    "IC-B": "IC-B",
+    "Podocyte": "Podocyte",
+    "PEC": "PEC",
+    "EC-GC": "EC-GC",
+    "EC-PTC": "EC-PTC",
+    "EC-AEA/DVR": "EC-AEA/DVR",
+    "EC-LYM": "EC-LYM",
+    "Mesangial": "Mesangial",
+    "VSMC": "VSMC",
+    "Pericyte": "Pericyte",
+    "Fibro-1": "Fibroblast",
+    "Fibro-2": "Fibroblast",
+    "Macrophage": "Macrophage",
+    "cDC1": "cDC1",
+    "cDC2": "cDC2",
+    "pDC": "pDC",
+    "Mast cell": "Mast cell",
+    "Neutrophil": "Neutrophil",
+    "T/NK cell": "T/NK cell",
+    "B cell": "B cell",
+    "Plasma cell": "Plasma cell"
+  },
+  "type_to_compartment": {
+    "PT": "PT",
+    "iPT": "PT",
+    "DTL_ATL": "Loop",
+    "TAL": "Loop",
+    "iTAL": "Loop",
+    "DCT": "Distal",
+    "CNT": "Distal",
+    "PC": "Distal",
+    "iDCT_CNT_PC": "Distal",
+    "IC-A": "Distal",
+    "IC-B": "Distal",
+    "Podocyte": "Glom",
+    "PEC": "Glom",
+    "Mesangial": "Glom",
+    "EC-GC": "Endo",
+    "EC-PTC": "Endo",
+    "EC-AEA/DVR": "Endo",
+    "EC-LYM": "Endo",
+    "VSMC": "Stroma",
+    "Pericyte": "Stroma",
+    "Fibro-1": "Stroma",
+    "Fibro-2": "Stroma",
+    "Adipocyte": "Stroma",
+    "Macrophage": "Immune",
+    "cDC1": "Immune",
+    "cDC2": "Immune",
+    "pDC": "Immune",
+    "Mast cell": "Immune",
+    "Neutrophil": "Immune",
+    "T/NK cell": "Immune",
+    "B cell": "Immune",
+    "Plasma cell": "Immune",
+    "Schwann": "Neural",
+    "Doublet": "Exclude",
+    "Fibroblast": "Stroma"
+  },
+  "l2_to_ref": {
+    "PT": "PT",
+    "iPT": "PT",
+    "DTL_ATL": "DTL_ATL",
+    "TAL": "TAL",
+    "iTAL": "TAL",
+    "DCT": "DCT_CNT_CD",
+    "CNT": "DCT_CNT_CD",
+    "PC": "DCT_CNT_CD",
+    "iDCT_CNT_PC": "DCT_CNT_CD",
+    "IC-A": "IC",
+    "IC-B": "IC",
+    "Podocyte": "Podo",
+    "PEC": "PEC",
+    "EC-GC": "EC",
+    "EC-PTC": "EC",
+    "EC-AEA/DVR": "EC",
+    "EC-LYM": "EC",
+    "Mesangial": "Stroma",
+    "VSMC": "Stroma",
+    "Pericyte": "Stroma",
+    "Fibro-1": "Stroma",
+    "Fibro-2": "Stroma",
+    "Schwann": "Stroma",
+    "Adipocyte": "Stroma",
+    "Macrophage": "Immune",
+    "cDC1": "Immune",
+    "cDC2": "Immune",
+    "pDC": "Immune",
+    "Mast cell": "Immune",
+    "Neutrophil": "Immune",
+    "T/NK cell": "Immune",
+    "B cell": "Immune",
+    "Plasma cell": "Immune",
+    "Fibroblast": "Stroma"
+  },
+  "candidate_markers": {
+    "PT": [
+      "SLC5A2",
+      "LRP2",
+      "ALDOB"
+    ],
+    "iPT": [
+      "HAVCR1",
+      "VCAM1"
+    ],
+    "DTL_ATL": [
+      "PKHD1",
+      "CLDN10",
+      "SLC44A5",
+      "PROM1"
+    ],
+    "TAL": [
+      "UMOD",
+      "SLC12A1"
+    ],
+    "iTAL": [
+      "ITGB6",
+      "PROM1",
+      "SPP1"
+    ],
+    "DCT": [
+      "SLC12A3",
+      "TRPM6"
+    ],
+    "CNT": [
+      "CALB1",
+      "SLC8A1"
+    ],
+    "PC": [
+      "AQP2",
+      "AQP3"
+    ],
+    "iDCT_CNT_PC": [
+      "SLPI",
+      "MMP7",
+      "CLU",
+      "TACSTD2"
+    ],
+    "IC-A": [
+      "SLC4A1"
+    ],
+    "IC-B": [
+      "SLC26A7",
+      "SLC26A4",
+      "INSRR"
+    ],
+    "Podocyte": [
+      "PLA2R1",
+      "PTPRO",
+      "NPHS2",
+      "PODXL"
+    ],
+    "PEC": [
+      "CLDN1",
+      "CFH"
+    ],
+    "Mesangial": [
+      "AGTR1",
+      "ITGA8",
+      "POSTN"
+    ],
+    "EC-GC": [
+      "SOST",
+      "PODXL",
+      "EHD3"
+    ],
+    "EC-PTC": [
+      "PLVAP",
+      "CD34"
+    ],
+    "EC-AEA/DVR": [
+      "GJA5",
+      "EFNB2",
+      "SEMA3G"
+    ],
+    "EC-LYM": [
+      "FLT4",
+      "PDPN",
+      "PROX1",
+      "MMRN1"
+    ],
+    "VSMC": [
+      "PLN",
+      "MYH11",
+      "CNN1",
+      "ACTA2"
+    ],
+    "Pericyte": [
+      "ABCC9",
+      "KCNJ8",
+      "RGS5",
+      "NOTCH3"
+    ],
+    "Fibro-1": [
+      "C7",
+      "FBLN5",
+      "DCN",
+      "PDGFRA"
+    ],
+    "Fibro-2": [
+      "POSTN",
+      "COL1A1",
+      "FAP"
+    ],
+    "Macrophage": [
+      "C1QA",
+      "C1QB",
+      "CD68"
+    ],
+    "cDC1": [
+      "XCR1",
+      "CLEC9A",
+      "WDFY4"
+    ],
+    "cDC2": [
+      "FCER1A",
+      "CD1C",
+      "CLEC10A"
+    ],
+    "pDC": [
+      "CLEC4C",
+      "IL3RA",
+      "GZMB"
+    ],
+    "Mast cell": [
+      "MS4A2",
+      "KIT",
+      "CPA3",
+      "TPSAB1"
+    ],
+    "Neutrophil": [
+      "CSF3R",
+      "FPR1",
+      "FCGR3B"
+    ],
+    "T/NK cell": [
+      "CD3E",
+      "CD8A",
+      "GZMK",
+      "IL7R"
+    ],
+    "B cell": [
+      "MS4A1",
+      "CD79A",
+      "CD19"
+    ],
+    "Plasma cell": [
+      "MZB1",
+      "DERL3",
+      "TNFRSF17"
+    ],
+    "Schwann": [
+      "SOX10",
+      "MPZ",
+      "PLP1"
+    ],
+    "Adipocyte": [
+      "ADIPOQ",
+      "PLIN1",
+      "LPL"
+    ],
+    "Fibroblast": [
+      "C7",
+      "FBLN5",
+      "DCN",
+      "PDGFRA",
+      "POSTN",
+      "COL1A1",
+      "FAP"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+[tool.importlinter]
+root_packages = ["compute"]
+
+[[tool.importlinter.contracts]]
+name = "Domain depends on contracts, never reverse"
+type = "layers"
+layers = [
+    "compute.domain",
+    "compute.contracts",
+]
+
+[[tool.importlinter.contracts]]
+name = "Contracts stay pure"
+type = "forbidden"
+source_modules = ["compute.contracts"]
+forbidden_modules = ["compute.domain", "aiida", "anndata", "scanpy", "h5py", "torch", "matplotlib"]
+
+[[tool.importlinter.contracts]]
+name = "Domain stays free of IO, viz, and AiiDA"
+type = "forbidden"
+source_modules = ["compute.domain"]
+forbidden_modules = ["aiida", "matplotlib", "subprocess"]
